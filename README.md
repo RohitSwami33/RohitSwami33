@@ -1,48 +1,50 @@
-# Hi, I'm Rohit 👋
+# Hi, I'm Rohit
 
-**Backend & AI Infrastructure Engineer · Full-Stack Developer · Cybersecurity Researcher**  
-📍 Navi Mumbai, India · 📫 rohitswami537@gmail.com · [LinkedIn](https://linkedin.com/in/rohitswami33) · [Resume](https://github.com/RohitSwami33)
+**LLM post-training and on-device inference.** I make small models good, then make them fit on hardware you already own.
+
+📍 Navi Mumbai, India · 📫 [rohitswami537@gmail.com](mailto:rohitswami537@gmail.com) · [LinkedIn](https://linkedin.com/in/rohitswami33) · [X](https://x.com/Zoro3008) · B.Tech AI & Data Science, SIES GST (CGPA 9.5/10)
 
 ---
 
 ## What I'm building
 
-**[Chameleon](https://github.com/RohitSwami33/Chameleon-cybersecurity-ml)** — a self-evolving, privacy-preserving honeypot system  
-PyTorch BiLSTM fast-filter + LoRA fine-tuned Qwen 3.5 2B edge LLM via Apple MLX  
-Evaluated on 5,000 synthetic adversarial payloads → **99.97% detection in controlled testing**  
-Two custom algorithms: **TC-PSO** (adaptive botnet tarpitting) · **S-RRT** (deceptive filesystem evolution under RAM constraints)  
-📄 Under academic review — targeting IEEE ANTS / Springer ICISS 2026
+**[Qwen3.5-4B post-training](https://github.com/RohitSwami33/LLM)** · on a single 12 GB GPU
+QLoRA SFT, then ORPO on 10,000 preference pairs (HaluEval, SciQ, PubMedQA, OpenBookQA).
+GSM8K flexible exact match went **6% to 66%** on a paired 50-item eval (+60 pts, 95% bootstrap CI +46 to +74).
+Then merged, quantized to GGUF (8,023 MiB to 2,692 MiB) and shipped as an offline Android app on llama.cpp with KleidiAI ARM kernels, 8k context and a quantized KV cache.
+
+**[Chameleon](https://github.com/RohitSwami33/Chameleon-cybersecurity-ml)** · adaptive, privacy-preserving honeypot
+PyTorch BiLSTM fast-filter plus a 4-bit quantized Qwen edge LLM on Apple MLX.
+**99.97% detection** across 1,000+ simulated attack sessions, zero cloud data leakage.
+Two original metaheuristics: **TC-PSO** (threat-calibrated tarpit delays) and **S-RRT** (semantic deception filesystem evolution).
+📄 Under review at Elsevier · [arXiv:2608.15407](https://arxiv.org/abs/2608.15407)
 
 ---
 
 ## Highlights
 
-- 🏆 **Best CTO** — Bizence Startup & Problem-Solving Competition 2026
-- 🏆 **Best Project in Fintech & Open Innovation** — GDG AI Hackathon 2.0 (Mumbai × Pune)
-- 🔒 Built LLM firewall for production AI chatbot achieving **99.9% protection against jailbreak and prompt injection**
-- 🏗️ Sole backend architect on BenefitIQ — **44-stage automated ML pipeline** deployed on GCP for Reliance General Insurance
-- 📈 XGBoost + LSTM intraday trading model on Nifty 500 — **646.6% simulated return** (before transaction costs)
-- 🎓 CGPA 9.3/10 · Semester IV SGPA 10.0/10 · NPTEL Elite (IIT Kharagpur)
-- ⚖️ Self-represented and won a consumer court case against Asus India Pvt Ltd
+- 🏆 **Best Project, Fintech & Open Innovation** · GDG AI Hackathon 2.0 (Mumbai x Pune), top individual scorer in the Mumbai round
+- 🏆 **Best CTO** · Bizence Startup & Problem-Solving Competition, 48-hour Next.js + FastAPI MVP
+- 🏗️ Sole backend architect on **BenefitIQ** for Reliance General Insurance: 44-stage automated ingestion pipeline, 4 ML engines, full GCP deployment
+- 🔒 Production AI chatbot with a custom **LLM firewall at 99.9%** jailbreak and prompt-injection resistance
+- 📈 NIFTY-500 research pipeline with strict out-of-sample splits: **+54.9% held-out 2026 backtest, Sharpe 3.64** after modeled costs (paper trading)
+- 🎓 CGPA 9.5/10 · Semester IV SGPA 10.0/10 · NPTEL Elite, IIT Kharagpur
 
 ---
 
 ## Tech Stack
 
-**AI / ML**  
-`PyTorch` `TensorFlow` `Scikit-learn` `XGBoost` `LangChain` `LangGraph` `RAG` `LoRA Fine-Tuning` `Apple MLX` `NLP` `Computer Vision` `Synthetic Data Generation` `Metaheuristic Optimization`
+**LLM post-training & optimization**
+`SFT` `DPO` `GRPO` `ORPO` `LoRA / QLoRA` `refusal-direction removal` `quantization (GGUF, GSQ-RCO, Unsloth Dynamic)` `pruning` `llama.cpp` `KleidiAI` `Apple MLX`
 
-**Backend & Full-Stack**  
-`FastAPI` `Node.js` `Express.js` `React.js` `Next.js` `WebSockets` `REST API` `TailwindCSS`
+**AI / ML**
+`PyTorch` `TensorFlow` `Scikit-learn` `XGBoost` `LightGBM` `LangChain` `LangGraph` `RAG` `NLP` `RL (SAC, PPO, CEM)` `metaheuristic optimization`
 
-**Databases**  
-`PostgreSQL` `MongoDB` `Firebase` `Redis` `FAISS` `Chroma`
+**Backend & Full-Stack**
+`FastAPI` `PostgreSQL` `MongoDB` `Redis` `Kafka` `Next.js` `React` `Node.js` `WebSockets`
 
-**DevOps & Cloud**  
-`Docker` `Kubernetes` `Kafka` `GCP` `AWS (S3, Lambda)` `GitHub Actions` `CI/CD` `Render`
-
-**Blockchain**  
-`Solidity` `Ethereum` `Truffle` `Web3.js` `Ethers.js`
+**DevOps & Cloud**
+`Docker` `Kubernetes` `GCP` `AWS (S3, Lambda)` `Azure` `GitHub Actions`
 
 ---
 
@@ -50,33 +52,33 @@ Two custom algorithms: **TC-PSO** (adaptive botnet tarpitting) · **S-RRT** (dec
 
 | Project | Stack | What it does |
 |---|---|---|
-| [Chameleon](https://github.com/RohitSwami33/Chameleon-cybersecurity-ml) | PyTorch · MLX · Qwen · FastAPI | Self-evolving honeypot — 99.97% adversarial detection, IEEE ANTS 2026 |
-| BenefitIQ | FastAPI · PostgreSQL · Redis · Docker · GCP | 44-stage automated ML risk intelligence platform for Reliance General Insurance |
-| [FinManage](https://github.com/RohitSwami33) | Next.js · Gemini API · Google ADK | 6-agent AI FinTech platform — GDG Hackathon Winner |
-| [Chatty](https://github.com/RohitSwami33/chatApp) | MERN · Socket.io · JWT | Real-time chat — sub-100ms delivery, deployed to production |
-| [Trading Model](https://github.com/RohitSwami33) | XGBoost · LSTM · GCP | Intraday signal model on Nifty 500 — 646.6% simulated return |
-| [Nyaya-Setu](https://github.com/RohitSwami33) | FastAPI · LangChain · FAISS · RAG | AI legal-tech for Indian consumer courts — validated in real case |
-| [LangGraph Agent](https://github.com/RohitSwami33) | LangGraph · LangChain · Python | Stateful multi-turn agent — 90%+ multi-step query resolution |
+| [LLM post-training](https://github.com/RohitSwami33/LLM) | QLoRA · ORPO · GGUF · llama.cpp | Qwen3.5-4B GSM8K 6% to 66% on one 12 GB GPU, deployed offline on Android |
+| [Chameleon](https://github.com/RohitSwami33/Chameleon-cybersecurity-ml) | PyTorch · MLX · Qwen · FastAPI | Self-evolving honeypot, 99.97% detection, Elsevier under review |
+| [nse-alpha-rl](https://github.com/RohitSwami33/nse-alpha-rl) | LightGBM · PyTorch · RL · Azure | NIFTY-500 intraday forecasting + cost-aware RL portfolio policies |
+| [VoicePolish](https://github.com/RohitSwami33/VoicePolishh) | Flutter · Kotlin · sherpa-onnx | Offline Android dictation, on-device Qwen3-ASR 0.6B, floating mic |
+| [FinManage](https://github.com/RohitSwami33/Finmanage) | Next.js · Gemini · Google ADK | 6-agent AI fintech platform, GDG Hackathon winner |
+| [LangGraph Agent](https://github.com/RohitSwami33/Langraph-chatbot) | LangGraph · LangChain · Python | Stateful multi-turn agent, 90%+ multi-step query resolution |
+| [Chatty](https://github.com/RohitSwami33/chatApp) | MERN · Socket.io · JWT | Real-time chat, sub-100ms delivery, live presence |
 
 ---
 
 ## Work Experience
 
-**Backend & Forward Deployed Engineer** · Freelance, Reliance General Insurance · 2025–2026  
-Built BenefitIQ end-to-end: 44-stage ML pipeline, 4 ML engines (risk scoring, fraud detection, renewal optimization, Monte Carlo simulation), AI chatbot with LLM firewall, full GCP deployment. Sole architect, delivered Phase 1 in 3 weeks.
+**Technical Officer** · Nitrix Talent Media · Aug 2026 to present, remote
+Automation pipelines and tooling integration across agency client workflows.
 
-**Lead AI Researcher & Architect** · SIES Graduate School of Technology · Jan 2026–Present  
-Building Chameleon — self-evolving honeypot with BiLSTM + LoRA fine-tuned edge LLM. Two custom metaheuristic algorithms under academic review for IEEE/Springer 2026.
+**Backend Developer (Contract)** · Reliance General Insurance · May to Jul 2026, remote
+Sole backend architect on BenefitIQ: 44-stage pipeline ingesting Excel with zero manual intervention, 4 ML engines (risk scoring, renewal pricing, fraud, anomaly) with a Monte Carlo layer, FastAPI + Redis + Docker on GCP.
 
-**Co-Founder & CTO** · Bizence Startup Competition · 2026  
-Built Next.js + FastAPI MVP under 48-hour conditions. Awarded Best CTO.
+**Lead AI Researcher & Architect** · SIES Graduate School of Technology · Jan to Jun 2026
+Chameleon, plus 5,000 synthetic attack payloads generated via the DeepSeek API to LoRA fine-tune the edge LLM to ~90% adversarial classification accuracy.
 
 ---
 
 ## GitHub Stats
 
 ![Rohit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RohitSwami33&show_icons=true&theme=default&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RohitSwami33&layout=compact&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RohitSwami33&layout=compact&theme=default&hide_border=true&langs_count=8)
 
 ---
 
@@ -84,5 +86,6 @@ Built Next.js + FastAPI MVP under 48-hour conditions. Awarded Best CTO.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohitswami33)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rohitswami537@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/Zoro3008)
 
-Open to **remote internships and contract roles** — AI Security · Backend & AI Infrastructure · LLM Systems · Full-Stack
+Open to **remote internships** in LLM post-training, inference and serving, or AI backend engineering.
