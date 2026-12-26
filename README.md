@@ -34,9 +34,19 @@ B.E. in AI & Data Science @ SIES GST, Mumbai (Expected May 2028 · CGPA 9.5/10 �
 
 ---
 
+## Full-Stack & Product Engineering
+
+- **BenefitIQ ([`BenefitIQ-v2`](https://github.com/RohitSwami33/BenefitIQ-v2) · Contract, Reliance General Insurance):** Sole full-stack & backend architect for an institutional corporate health insurance analytics platform (`FastAPI` + `React/Vite` + `Supabase/PostgreSQL` + `Redis` + `GCP`). Built a 44-stage parallel ingestion pipeline mapping 174 IRDAI F15 parameters to 47 derived KPIs with REST/SSE streaming, 4 containerized ML engines, and an in-pipeline LLM prompt-injection firewall.
+- **FinManage ([`Finmanage`](https://github.com/RohitSwami33/Finmanage) · GDG AI Hackathon 2.0 Winner):** Full-stack multi-agent fintech platform built with `Next.js 14 (App Router)`, `TypeScript`, `TailwindCSS`, `Firebase Auth/Firestore`, `Three.js`, `D3.js`, and `LangGraph` ReAct agents (5-persona AI Council with 3-tier LLM failover + Telegram Bot API), Dockerized for GCP Cloud Run.
+- **WariMesh ([`Warimesh`](https://github.com/RohitSwami33/Warimesh)):** Offline-first multi-hop Bluetooth Low Energy (BLE) emergency alert app (`Flutter`, `SQLite`, compact 13-byte BLE advertising packets) with opportunistic syncing to a `Supabase Realtime` WebSocket live web dashboard (<1 s rendering).
+- **Chatty ([`chatApp`](https://github.com/RohitSwami33/chatApp)) & Web Builds ([`Event-Ease`](https://github.com/RohitSwami33/Event-Ease) · [`chess-site`](https://github.com/RohitSwami33/chess-site)):** Real-time MERN messaging app (`MongoDB`, `Express`, `React`, `Node.js`, `Socket.io`, JWT + bcrypt, sub-100 ms delivery), full-stack college tech-fest registration & admin portal, and real-time multiplayer chess on Vercel.
+
+---
+
 ## Tech Stack & Highlights
 
-- **Languages:** Python, C/C++, Rust, Kotlin, TypeScript, SQL
+- **Languages:** Python, JavaScript, TypeScript, C/C++, Rust, Kotlin, Dart, SQL
+- **Frontend & Full-Stack:** Next.js 14, React, Vite, TailwindCSS, Node.js, Express, Socket.io, Supabase, MongoDB, Firebase, Three.js, D3.js
 - **Inference & On-Device AI:** `llama.cpp`, ARM64 NEON/SIMD, KleidiAI, Apple MLX/Metal, `sherpa-onnx`, Pipecat, GGUF Quantization, Speculative Decoding
 - **ML & Post-Training:** PyTorch, LoRA/QLoRA, SFT, ORPO, DPO, GRPO, LightGBM, Reinforcement Learning (SAC, PPO, CEM)
 - **Backend & Infra:** FastAPI, PostgreSQL, Redis, Docker, GCP, Cloudflare Workers, GitHub Actions, Git
@@ -44,4 +54,4 @@ B.E. in AI & Data Science @ SIES GST, Mumbai (Expected May 2028 · CGPA 9.5/10 �
 
 ---
 
-*Open to remote internships in AI Systems, Inference / Serving, Voice AI, or Rust / Backend Engineering.*
+*Open to remote internships in AI Systems, Inference / Serving, Voice AI, or Full-Stack / Backend Engineering.*
